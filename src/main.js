@@ -1,0 +1,14 @@
+import { createApp } from 'vue'
+import App from './App.vue'
+import PrimeVue from 'primevue/config'
+import 'primeicons/primeicons.css'
+import './style.css'
+// import 'primevue/resources/primevue.min.css'
+
+const app = createApp(App)
+
+app.use(PrimeVue, {
+  unstyled: true
+})
+
+app.mount('#app')
